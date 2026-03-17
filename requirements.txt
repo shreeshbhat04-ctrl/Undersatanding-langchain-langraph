@@ -1,0 +1,5 @@
+langchain-openai
+langchain-pinecone
+langgraph
+pinecone-client
+python-dotenv
